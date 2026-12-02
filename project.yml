@@ -1,0 +1,22 @@
+name: VideoGallery
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  VideoGallery:
+    type: application
+    platform: iOS
+    sources:
+      - path: VideoGallery
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.videogallery
+        PRODUCT_NAME: VideoGallery
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_KEY_CFBundleDisplayName: Video Gallery
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGNING_ALLOWED: NO
